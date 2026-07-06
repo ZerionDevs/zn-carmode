@@ -46,7 +46,7 @@ window.onload = function() {
     const shiftText = document.getElementById('shift-text');
 
     document.getElementById('close-btn').addEventListener('click', function() {
-        fetch('https://carmode-ZerionDevelopment/close', { method: 'POST' }).then(() => {});
+        fetch('https://zn-carmode/close', { method: 'POST' }).then(() => {});
     });
 
     document.querySelectorAll('.mode-btn').forEach(function(button) {
@@ -56,7 +56,7 @@ window.onload = function() {
                 return;
             }
 
-            fetch('https://carmode-ZerionDevelopment/setMode', {
+            fetch('https://zn-carmode/setMode', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ mode: selectedMode })
